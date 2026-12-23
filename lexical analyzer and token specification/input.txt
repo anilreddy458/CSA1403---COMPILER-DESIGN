@@ -1,0 +1,9 @@
+// sample program
+int main() {
+    int a = 10, b = 20;
+    /* add the
+       two numbers */
+    if (a <= b)
+        a = a + b;
+    return 0;
+}
